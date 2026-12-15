@@ -1,0 +1,114 @@
+{
+  "alerts": 33,
+  "thresholds": [
+    45,
+    60,
+    80
+  ],
+  "threats": [
+    {
+      "src_ip": "192.0.2.14",
+      "cve": "CVE-2023-6548",
+      "alerts": 10,
+      "cvss": 8.8,
+      "epss": 0.02417,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 87.6,
+      "risk_level": "Критический",
+      "action": "Имитация блокировки IP · Имитация уведомления"
+    },
+    {
+      "src_ip": "203.0.113.8",
+      "cve": "CVE-2023-6549",
+      "alerts": 7,
+      "cvss": 8.2,
+      "epss": 0.12392,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 77.8,
+      "risk_level": "Высокий",
+      "action": "Имитация уведомления"
+    },
+    {
+      "src_ip": "192.0.2.56",
+      "cve": "CVE-2023-6549",
+      "alerts": 4,
+      "cvss": 8.2,
+      "epss": 0.12392,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 62.8,
+      "risk_level": "Высокий",
+      "action": "Имитация уведомления"
+    },
+    {
+      "src_ip": "198.51.100.27",
+      "cve": "CVE-2023-6548",
+      "alerts": 5,
+      "cvss": 8.8,
+      "epss": 0.02417,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 62.6,
+      "risk_level": "Высокий",
+      "action": "Имитация уведомления"
+    },
+    {
+      "src_ip": "203.0.113.41",
+      "cve": "CVE-2023-6549",
+      "alerts": 3,
+      "cvss": 8.2,
+      "epss": 0.12392,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 57.8,
+      "risk_level": "Средний",
+      "action": "Предупреждение в консоли"
+    },
+    {
+      "src_ip": "198.51.100.9",
+      "cve": "CVE-2023-6548",
+      "alerts": 2,
+      "cvss": 8.8,
+      "epss": 0.02417,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 47.6,
+      "risk_level": "Средний",
+      "action": "Предупреждение в консоли"
+    },
+    {
+      "src_ip": "192.0.2.90",
+      "cve": "CVE-2023-6548",
+      "alerts": 1,
+      "cvss": 8.8,
+      "epss": 0.02417,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 42.6,
+      "risk_level": "Низкий",
+      "action": "Запись в журнал"
+    },
+    {
+      "src_ip": "203.0.113.52",
+      "cve": "CVE-2023-6548",
+      "alerts": 1,
+      "cvss": 8.8,
+      "epss": 0.02417,
+      "cvss_source": "Vulners (снимок)",
+      "epss_date": "2026-11-30",
+      "epss_source": "FIRST API",
+      "risk_score": 42.6,
+      "risk_level": "Низкий",
+      "action": "Запись в журнал"
+    }
+  ]
+}
