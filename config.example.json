@@ -1,0 +1,11 @@
+{
+  "log": "data/eve.json",
+  "snapshot": "data/scores.json",
+  "output": "reports",
+  "thresholds": [45, 60, 80],
+  "timeout": 6,
+  "epss_date": "2026-11-30",
+  "vulners_api_key": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}
